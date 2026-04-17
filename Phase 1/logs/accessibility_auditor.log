@@ -340,3 +340,115 @@
 2026-04-16 21:58:48,714 - src.pipeline - INFO - ================================================================================
 2026-04-16 21:58:48,714 - src.pipeline - INFO - Audit pipeline completed in 1.03s
 2026-04-16 21:58:48,714 - src.pipeline - INFO - ================================================================================
+2026-04-17 12:00:35,545 - src.pipeline - INFO - ================================================================================
+2026-04-17 12:00:35,548 - src.pipeline - INFO - Starting accessibility audit pipeline for Sample City
+2026-04-17 12:00:35,549 - src.pipeline - INFO - ================================================================================
+2026-04-17 12:00:35,549 - src.pipeline - INFO - Loading data for Sample City...
+2026-04-17 12:00:35,549 - src.data_loaders - INFO - Using mock data loader
+2026-04-17 12:00:35,552 - src.data_loaders - INFO - Loaded 50 stops and 263 grievances
+2026-04-17 12:00:35,552 - src.pipeline - INFO - Loaded 50 stops and 263 grievances
+2026-04-17 12:00:35,553 - src.pipeline - INFO - Clustering grievances...
+2026-04-17 12:00:35,560 - src.clustering - INFO - Clustering 263 grievances using tfidf method
+2026-04-17 12:00:35,569 - src.text_processing - INFO - TF-IDF vectorization: 263 documents, 68 features
+2026-04-17 12:00:35,569 - src.clustering - INFO - Vectorized to shape: (263, 68)
+2026-04-17 12:00:35,569 - src.clustering - INFO - Finding optimal clusters (K range: 3-15)
+2026-04-17 12:00:41,536 - src.clustering - INFO - Optimal K: 15 with silhouette score: 0.821
+2026-04-17 12:00:43,600 - src.clustering - INFO - Created 15 clusters
+2026-04-17 12:00:43,610 - src.clustering - INFO - Labeled clusters with themes
+2026-04-17 12:00:43,610 - src.pipeline - INFO - Created 15 clusters
+2026-04-17 12:00:43,611 - src.pipeline - INFO - Scoring accessibility gaps...
+2026-04-17 12:00:43,611 - src.gap_scorer - INFO - Scoring 50 stops for accessibility gaps
+2026-04-17 12:00:43,613 - src.gap_scorer - INFO - Scored 50 stops
+2026-04-17 12:00:43,613 - src.gap_scorer - INFO - CRITICAL: 20
+2026-04-17 12:00:43,613 - src.gap_scorer - INFO - HIGH: 10
+2026-04-17 12:00:43,614 - src.gap_scorer - INFO - MEDIUM: 18
+2026-04-17 12:00:43,614 - src.gap_scorer - INFO - LOW: 2
+2026-04-17 12:00:43,614 - src.pipeline - INFO - Generating audit report...
+2026-04-17 12:00:43,614 - src.pipeline - INFO - Report generated: AUDIT_20260417_120043_d372cc3c
+2026-04-17 12:00:43,614 - src.pipeline - INFO - ================================================================================
+2026-04-17 12:00:43,614 - src.pipeline - INFO - Audit pipeline completed in 8.07s
+2026-04-17 12:00:43,614 - src.pipeline - INFO - ================================================================================
+2026-04-17 12:05:08,464 - src.pipeline - INFO - ================================================================================
+2026-04-17 12:05:08,464 - src.pipeline - INFO - Starting accessibility audit pipeline for Sample City
+2026-04-17 12:05:08,464 - src.pipeline - INFO - ================================================================================
+2026-04-17 12:05:08,465 - src.pipeline - INFO - Loading data for Sample City...
+2026-04-17 12:05:08,465 - src.data_loaders - INFO - Using mock data loader
+2026-04-17 12:05:08,468 - src.data_loaders - INFO - Loaded 50 stops and 263 grievances
+2026-04-17 12:05:08,468 - src.pipeline - INFO - Loaded 50 stops and 263 grievances
+2026-04-17 12:05:08,469 - src.pipeline - INFO - Clustering grievances...
+2026-04-17 12:05:08,470 - src.clustering - INFO - Clustering 263 grievances using tfidf method
+2026-04-17 12:05:08,473 - src.text_processing - INFO - TF-IDF vectorization: 263 documents, 68 features
+2026-04-17 12:05:08,474 - src.clustering - INFO - Vectorized to shape: (263, 68)
+2026-04-17 12:05:08,474 - src.clustering - INFO - Finding optimal clusters (K range: 3-15)
+2026-04-17 12:05:09,583 - src.clustering - INFO - Optimal K: 15 with silhouette score: 0.821
+2026-04-17 12:05:09,706 - src.clustering - INFO - Created 15 clusters
+2026-04-17 12:05:09,719 - src.clustering - INFO - Labeled clusters with themes
+2026-04-17 12:05:09,719 - src.pipeline - INFO - Created 15 clusters
+2026-04-17 12:05:09,720 - src.pipeline - INFO - Scoring accessibility gaps...
+2026-04-17 12:05:09,720 - src.gap_scorer - INFO - Scoring 50 stops for accessibility gaps
+2026-04-17 12:05:09,723 - src.gap_scorer - INFO - Scored 50 stops
+2026-04-17 12:05:09,723 - src.gap_scorer - INFO - CRITICAL: 20
+2026-04-17 12:05:09,723 - src.gap_scorer - INFO - HIGH: 10
+2026-04-17 12:05:09,723 - src.gap_scorer - INFO - MEDIUM: 18
+2026-04-17 12:05:09,723 - src.gap_scorer - INFO - LOW: 2
+2026-04-17 12:05:09,723 - src.pipeline - INFO - Generating audit report...
+2026-04-17 12:05:09,724 - src.pipeline - INFO - Report generated: AUDIT_20260417_120509_bb1d0f87
+2026-04-17 12:05:09,724 - src.pipeline - INFO - ================================================================================
+2026-04-17 12:05:09,724 - src.pipeline - INFO - Audit pipeline completed in 1.26s
+2026-04-17 12:05:09,724 - src.pipeline - INFO - ================================================================================
+2026-04-17 12:08:31,840 - src.pipeline - INFO - ================================================================================
+2026-04-17 12:08:31,840 - src.pipeline - INFO - Starting accessibility audit pipeline for Sample City
+2026-04-17 12:08:31,840 - src.pipeline - INFO - ================================================================================
+2026-04-17 12:08:31,840 - src.pipeline - INFO - Loading data for Sample City...
+2026-04-17 12:08:31,840 - src.data_loaders - INFO - Using mock data loader
+2026-04-17 12:08:31,843 - src.data_loaders - INFO - Loaded 50 stops and 263 grievances
+2026-04-17 12:08:31,844 - src.pipeline - INFO - Loaded 50 stops and 263 grievances
+2026-04-17 12:08:31,844 - src.pipeline - INFO - Clustering grievances...
+2026-04-17 12:08:31,845 - src.clustering - INFO - Clustering 263 grievances using tfidf method
+2026-04-17 12:08:31,847 - src.text_processing - INFO - TF-IDF vectorization: 263 documents, 68 features
+2026-04-17 12:08:31,848 - src.clustering - INFO - Vectorized to shape: (263, 68)
+2026-04-17 12:08:31,848 - src.clustering - INFO - Finding optimal clusters (K range: 3-15)
+2026-04-17 12:08:32,932 - src.clustering - INFO - Optimal K: 15 with silhouette score: 0.821
+2026-04-17 12:08:33,050 - src.clustering - INFO - Created 15 clusters
+2026-04-17 12:08:33,066 - src.clustering - INFO - Labeled clusters with themes
+2026-04-17 12:08:33,066 - src.pipeline - INFO - Created 15 clusters
+2026-04-17 12:08:33,066 - src.pipeline - INFO - Scoring accessibility gaps...
+2026-04-17 12:08:33,067 - src.gap_scorer - INFO - Scoring 50 stops for accessibility gaps
+2026-04-17 12:08:33,070 - src.gap_scorer - INFO - Scored 50 stops
+2026-04-17 12:08:33,070 - src.gap_scorer - INFO - CRITICAL: 20
+2026-04-17 12:08:33,070 - src.gap_scorer - INFO - HIGH: 10
+2026-04-17 12:08:33,070 - src.gap_scorer - INFO - MEDIUM: 18
+2026-04-17 12:08:33,070 - src.gap_scorer - INFO - LOW: 2
+2026-04-17 12:08:33,071 - src.pipeline - INFO - Generating audit report...
+2026-04-17 12:08:33,071 - src.pipeline - INFO - Report generated: AUDIT_20260417_120833_00188328
+2026-04-17 12:08:33,071 - src.pipeline - INFO - ================================================================================
+2026-04-17 12:08:33,071 - src.pipeline - INFO - Audit pipeline completed in 1.23s
+2026-04-17 12:08:33,071 - src.pipeline - INFO - ================================================================================
+2026-04-17 12:10:30,258 - src.pipeline - INFO - ================================================================================
+2026-04-17 12:10:30,258 - src.pipeline - INFO - Starting accessibility audit pipeline for Sample City
+2026-04-17 12:10:30,258 - src.pipeline - INFO - ================================================================================
+2026-04-17 12:10:30,259 - src.pipeline - INFO - Loading data for Sample City...
+2026-04-17 12:10:30,259 - src.data_loaders - INFO - Using mock data loader
+2026-04-17 12:10:30,262 - src.data_loaders - INFO - Loaded 50 stops and 263 grievances
+2026-04-17 12:10:30,262 - src.pipeline - INFO - Loaded 50 stops and 263 grievances
+2026-04-17 12:10:30,262 - src.pipeline - INFO - Clustering grievances...
+2026-04-17 12:10:30,263 - src.clustering - INFO - Clustering 263 grievances using tfidf method
+2026-04-17 12:10:30,266 - src.text_processing - INFO - TF-IDF vectorization: 263 documents, 68 features
+2026-04-17 12:10:30,266 - src.clustering - INFO - Vectorized to shape: (263, 68)
+2026-04-17 12:10:30,267 - src.clustering - INFO - Finding optimal clusters (K range: 3-15)
+2026-04-17 12:10:31,356 - src.clustering - INFO - Optimal K: 15 with silhouette score: 0.821
+2026-04-17 12:10:31,475 - src.clustering - INFO - Created 15 clusters
+2026-04-17 12:10:31,490 - src.clustering - INFO - Labeled clusters with themes
+2026-04-17 12:10:31,490 - src.pipeline - INFO - Created 15 clusters
+2026-04-17 12:10:31,491 - src.pipeline - INFO - Scoring accessibility gaps...
+2026-04-17 12:10:31,491 - src.gap_scorer - INFO - Scoring 50 stops for accessibility gaps
+2026-04-17 12:10:31,495 - src.gap_scorer - INFO - Scored 50 stops
+2026-04-17 12:10:31,496 - src.gap_scorer - INFO - CRITICAL: 20
+2026-04-17 12:10:31,496 - src.gap_scorer - INFO - HIGH: 10
+2026-04-17 12:10:31,496 - src.gap_scorer - INFO - MEDIUM: 18
+2026-04-17 12:10:31,496 - src.gap_scorer - INFO - LOW: 2
+2026-04-17 12:10:31,496 - src.pipeline - INFO - Generating audit report...
+2026-04-17 12:10:31,497 - src.pipeline - INFO - Report generated: AUDIT_20260417_121031_8ae53455
+2026-04-17 12:10:31,497 - src.pipeline - INFO - ================================================================================
+2026-04-17 12:10:31,497 - src.pipeline - INFO - Audit pipeline completed in 1.24s
+2026-04-17 12:10:31,497 - src.pipeline - INFO - ================================================================================

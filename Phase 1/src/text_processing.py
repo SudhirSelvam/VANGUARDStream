@@ -55,7 +55,11 @@ class TextProcessor:
         """
         self.language = language
         self.lemmatizer = WordNetLemmatizer()
-        self.stop_words = set(stopwords.words(language))
+        try:
+            self.stop_words = set(stopwords.words(language))
+        except LookupError:
+            logger.warning("NLTK stopwords corpus unavailable. Continuing with empty stopword set.")
+            self.stop_words = set()
         self.vectorizer = None
     
     def clean_text(self, text: str) -> str:
@@ -98,7 +102,11 @@ class TextProcessor:
         Returns:
             List of tokens
         """
-        tokens = word_tokenize(text)
+        try:
+            tokens = word_tokenize(text)
+        except LookupError:
+            # Fallback tokenization when punkt resource is unavailable.
+            tokens = re.findall(r"[a-zA-Z]+", text)
         return tokens
     
     def lemmatize(self, tokens: List[str]) -> List[str]:
@@ -111,7 +119,11 @@ class TextProcessor:
         Returns:
             List of lemmatized tokens
         """
-        lemmatized = [self.lemmatizer.lemmatize(token) for token in tokens]
+        try:
+            lemmatized = [self.lemmatizer.lemmatize(token) for token in tokens]
+        except LookupError:
+            logger.warning("NLTK wordnet corpus unavailable. Skipping lemmatization.")
+            lemmatized = tokens
         return lemmatized
     
     def remove_stopwords(self, tokens: List[str]) -> List[str]:

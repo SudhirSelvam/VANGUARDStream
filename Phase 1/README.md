@@ -113,6 +113,55 @@ streamlit run src/dashboard.py
 
 Then open browser to `http://localhost:8501`
 
+## Deployment
+
+This repository is now deployment-ready for Streamlit hosting and containers.
+
+### Files Added for Deployment
+
+- `requirements.txt`: Lean runtime dependencies for hosting
+- `Procfile`: Start command for PaaS platforms
+- `runtime.txt`: Python version pin for compatible hosts
+- `render.yaml`: One-click Render service definition
+- `Dockerfile` and `.dockerignore`: Container deployment support
+
+### Option 1: Streamlit Community Cloud
+
+1. Push this project to GitHub.
+2. In Streamlit Community Cloud, create a new app from the repo.
+3. Set main file path to `src/dashboard.py`.
+4. Deploy.
+
+The platform will install from `requirements.txt` automatically.
+
+### Option 2: Render (recommended for private/internal apps)
+
+Use the included `render.yaml` or create a Web Service manually:
+
+- Build command:
+    - `pip install -r requirements.txt`
+- Start command:
+    - `streamlit run src/dashboard.py --server.address 0.0.0.0 --server.port $PORT`
+
+Then deploy from your Git repository.
+
+### Option 3: Docker
+
+Build and run locally:
+
+```bash
+docker build -t accessibility-auditor .
+docker run --rm -p 8501:8501 accessibility-auditor
+```
+
+Open `http://localhost:8501`.
+
+### Deployment Notes
+
+- This dashboard performs NLP preprocessing. The app now includes fallbacks if NLTK corpora are missing during startup.
+- For production stability, prefer Python `3.11` (see `runtime.txt`).
+- If deploying only the dashboard, `requirements.txt` is preferred over installing full optional training/inference stacks.
+
 ### 4. Start FastAPI Server
 
 ```bash
