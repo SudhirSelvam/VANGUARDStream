@@ -10,17 +10,18 @@ from pathlib import Path
 # Configure logging
 def setup_logging(log_level=logging.INFO):
     """Setup logging configuration."""
+    project_root = Path(__file__).resolve().parent.parent
+    logs_dir = project_root / "logs"
+    logs_dir.mkdir(parents=True, exist_ok=True)
+
     logging.basicConfig(
         level=log_level,
         format='%(asctime)s - %(name)s - %(levelname)s - %(message)s',
         handlers=[
             logging.StreamHandler(),
-            logging.FileHandler('logs/accessibility_auditor.log')
+            logging.FileHandler(logs_dir / 'accessibility_auditor.log', encoding='utf-8')
         ]
     )
-    
-    # Create logs directory if it doesn't exist
-    Path('logs').mkdir(exist_ok=True)
 
 
 def get_logger(name: str) -> logging.Logger:
